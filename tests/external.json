@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "selection": "All 3 numbered saddle photographs plus demo input and named custom board, selected by paths before inspecting pixels. Evaluate every file. Report ambiguous examples separately.",
+  "urls": [
+    "https://raw.githubusercontent.com/andrefakhoury/chess-board-recognition/e16fdf572f2d98e18c1c533e780b514175c5156d/data/my-data/8-6P1-8-7r-2k5-R7-2p2K2-8.png",
+    "https://raw.githubusercontent.com/rotemarie/chessboard-recon/1ab73dc0881c788c6e2557abf89318018f81893a/final_report/demo_input.jpg",
+    "https://raw.githubusercontent.com/Elucidation/chessboarddetect/ece9f9dafd1376e37b1462570e3b49d82c5e8ffc/saddle/0.jpg",
+    "https://raw.githubusercontent.com/Elucidation/chessboarddetect/ece9f9dafd1376e37b1462570e3b49d82c5e8ffc/saddle/1.jpg",
+    "https://raw.githubusercontent.com/Elucidation/chessboarddetect/ece9f9dafd1376e37b1462570e3b49d82c5e8ffc/saddle/2.jpg"
+  ]
+}

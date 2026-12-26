@@ -1,0 +1,197 @@
+[
+  {
+    "id": 0,
+    "condition": "CHESSReD oblique black and white on wood",
+    "size": [
+      720,
+      720
+    ],
+    "corners": [
+      [
+        98,
+        347
+      ],
+      [
+        366,
+        170
+      ],
+      [
+        646,
+        333
+      ],
+      [
+        383,
+        576
+      ]
+    ],
+    "occupied": "a1 a3 b2 b4 c3 d2 e1 d3 d4 e3 g2 g3 g5 a8 b7 a6 c6 d5 d7 e8 f7 g7 h6 g8",
+    "turn": 1,
+    "labels": [
+      "#...#.#.",
+      ".#.#.##.",
+      "#.#....#",
+      "...#..#.",
+      ".#.#....",
+      "#.###.#.",
+      ".#.#..#.",
+      "#...#..."
+    ],
+    "source": "Manual base-center occupancy, hand-marked corners and piece bases projected on the board"
+  },
+  {
+    "id": 1,
+    "condition": "CHESSReD perspective midgame",
+    "size": [
+      657,
+      658
+    ],
+    "corners": [
+      [
+        263,
+        166
+      ],
+      [
+        527,
+        256
+      ],
+      [
+        394,
+        503
+      ],
+      [
+        78,
+        355
+      ]
+    ],
+    "occupied": "a1 a2 b2 b3 b4 a7 c2 d2 d3 d4 d5 c8 d8 e1 e3 e5 e6 e7 f2 f3 f7 f8 g1 g3 g6 g7 g8 h3",
+    "turn": 1,
+    "labels": [
+      "..##.##.",
+      "#...###.",
+      "....#.#.",
+      "...##...",
+      ".#.#....",
+      ".#.#####",
+      "####.#..",
+      "#...#.#."
+    ],
+    "source": "Manual base-center occupancy, hand-marked corners and piece bases projected on the board"
+  },
+  {
+    "id": 2,
+    "condition": "single piece on folded green mat",
+    "size": [
+      1,
+      1
+    ],
+    "corners": [
+      [
+        0.172486,
+        0.078459
+      ],
+      [
+        0.766088,
+        0.084958
+      ],
+      [
+        0.911536,
+        0.880687
+      ],
+      [
+        0.087953,
+        0.893686
+      ]
+    ],
+    "occupied": "a1",
+    "turn": 1,
+    "labels": [
+      "........",
+      "........",
+      "........",
+      "........",
+      "........",
+      "........",
+      "........",
+      "#......."
+    ],
+    "source": "Manual base-center occupancy, printed coordinates and upstream normalized corner box centers"
+  },
+  {
+    "id": 3,
+    "condition": "empty board on folded green mat",
+    "size": [
+      1,
+      1
+    ],
+    "corners": [
+      [
+        0.158812,
+        0.075673
+      ],
+      [
+        0.758629,
+        0.082173
+      ],
+      [
+        0.902212,
+        0.865831
+      ],
+      [
+        0.07925,
+        0.892758
+      ]
+    ],
+    "occupied": "",
+    "turn": 1,
+    "labels": [
+      "........",
+      "........",
+      "........",
+      "........",
+      "........",
+      "........",
+      "........",
+      "........"
+    ],
+    "source": "Manual base-center occupancy, printed coordinates and upstream normalized corner box centers"
+  },
+  {
+    "id": 4,
+    "condition": "sparse position on folded green mat",
+    "size": [
+      1,
+      1
+    ],
+    "corners": [
+      [
+        0.158812,
+        0.075673
+      ],
+      [
+        0.758629,
+        0.082173
+      ],
+      [
+        0.902212,
+        0.865831
+      ],
+      [
+        0.07925,
+        0.899257
+      ]
+    ],
+    "occupied": "a2 b3 c1 c7 d4 d5 d6 e2 e4 f6 g2 g7 h6 h8",
+    "turn": 1,
+    "labels": [
+      ".......#",
+      "..#...#.",
+      "...#.#.#",
+      "...#....",
+      "...##...",
+      ".#......",
+      "#...#.#.",
+      "..#....."
+    ],
+    "source": "Manual base-center occupancy, printed coordinates and upstream normalized corner box centers"
+  }
+]

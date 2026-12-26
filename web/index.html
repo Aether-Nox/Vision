@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Boardline · Chess recorder</title><link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="bar"><div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="#195b48"/><path d="M8 25h18M10 21l7-6-5 1-3-3 6-6 1 2 5-2c4 4 5 9 4 14z" stroke="#fcfff5" stroke-width="2" stroke-linejoin="round"/><circle fill="white" cx="16" cy="12" r="1"/></svg>Boardline</div>
+<div class="row"><span id="storage">Initializing rules…</span><button id="debug">Diagnostics</button></div></div></header>
+<main>
+<div class="headline"><div><div class="eyebrow">CHESS RECORDER</div><h1>Game workspace</h1></div>
+<button id="setup">Set position</button></div>
+<div id="message" role="status" hidden></div>
+<div class="layout">
+<section class="panel capture">
+<div class="row between"><h2>Board input</h2><span class="tag" id="source">No source</span></div>
+<div class="view" id="view">
+<div id="intro"><svg viewBox="0 0 160 130" width="156" fill="none"><path stroke="#86c9aa" stroke-width="2" d="M10 32V10h24m92 0h24v22M10 98v22h24m92 0h24V98"/><g transform="translate(80 64) rotate(-12) skewX(12) scale(1 .8) translate(-52 -52)"><rect x="-5" y="-5" width="114" height="114" rx="4" fill="#badacc"/><pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse"><path fill="#497d6a" d="M0 0h13v13H0zm13 13h13v13H13z"/></pattern><rect width="104" height="104" fill="url(#p)"/></g><path d="M6 64h148" stroke="#abf4c8" stroke-width="2"/></svg><strong>Bring your board into view</strong><span>Include all four corners of the playing area.</span></div>
+<video id="video" playsinline muted hidden></video><img id="photo" alt="Uploaded board" hidden><canvas id="overlay" hidden></canvas><canvas id="flat" hidden></canvas>
+</div>
+<div class="row" id="timeline" hidden><button id="play">Play</button><input id="seek" type="range" min="0" step=".05" value="0"><small id="duration"></small></div>
+<div class="row expand"><button class="primary" id="camera">Use camera</button><button id="upload">Open file</button><input type="file" accept="image/*,video/*" id="file" hidden></div>
+<button class="link" id="sample" hidden>Try the supplied recording</button>
+<hr><div class="row between"><label for="turn">White pieces</label><select id="turn"><option value="">Choose side</option><option value="0">At bottom</option><option value="1">On left</option><option value="2">At top</option><option value="3">On right</option></select></div>
+<div class="row between"><span id="quality">Grid pending</span><button id="rectify" class="link">Rectified view</button></div>
+<div class="row expand"><button id="retry">Recalibrate</button><button id="corners">Mark corners</button></div>
+</section>
+<section class="panel board">
+<div class="row between"><h2 id="heading">Setup preview</h2><span class="tag" id="side">Unconfirmed</span></div>
+<div class="tabs"><button id="position" class="active">Position</button><button id="prediction">Prediction</button></div>
+<div id="grid" aria-label="Chessboard"></div>
+<div id="legend" hidden>● Occupied　? Unknown　× Covered　! Conflict</div>
+<div id="setupHint"><p>Confirm the starting position before recording moves.</p><button id="standard" class="primary wide">Confirm standard start</button></div>
+<div id="fenBox" hidden><div class="row between"><b>Confirmed FEN</b><button class="link" id="copy">Copy</button></div><div id="fen"></div></div>
+</section>
+<aside>
+<section class="panel"><div class="row between"><h2>Move review</h2><span id="signal" class="dot"></span></div>
+<strong id="review">Waiting for input</strong><p id="hint">Choose a camera, image or video to start.</p>
+<div id="lines"></div><button id="reject" class="wide" hidden>Reject suggestion</button>
+<details><summary>Enter move manually</summary><form id="manual" class="row"><input id="uci" placeholder="e2e4" required maxlength="5" pattern="[a-h][1-8][a-h][1-8][qrbn]?"><button>Confirm</button></form></details>
+</section>
+<section class="panel"><div class="row between"><h2>Game history</h2><button class="link" id="undo">Undo</button></div><div id="moves">No confirmed moves</div>
+<details><summary>PGN &amp; event log</summary><pre id="pgn"></pre><button id="log">Export history</button></details>
+</section>
+<section class="panel"><div class="row between"><h2>Stockfish</h2><span class="tag">17.1 Lite</span></div>
+<p>Confirmed position only · side to move</p><pre id="pv"></pre><button class="wide" id="analyze" disabled>Analyze position</button>
+<details><summary>Search limits</summary><div class="row"><label>Depth<input type="number" id="depth" min="1" max="35" value="15"></label><label>Seconds<input type="number" id="seconds" min=".1" max="30" value="1.5" step=".1"></label></div></details>
+</section></aside>
+</div>
+<footer><span id="mode">Classical CV</span><span id="health">ML disabled · local processing</span></footer>
+</main>
+<dialog id="options"><h2>Set confirmed position</h2><p>Start a new game or correct the board. The previous game stays in the event log.</p><textarea id="custom" placeholder="Paste a six-field FEN"></textarea><div class="row"><button id="apply" class="primary">Confirm FEN</button><button id="newGame">Standard start</button><button data-close>Cancel</button></div></dialog>
+<dialog id="correction"><h2 id="squareName"></h2><p id="reading"></p><select id="choice"></select><div class="row"><button id="correct" class="primary">Correct observation</button><button data-close>Cancel</button></div></dialog>
+<dialog id="diagnostics"><div class="row between"><h2>Diagnostics</h2><button data-close>Close</button></div><label>Recognition<select id="engine"><option value="cv">Classical CV</option><option value="hybrid">Hybrid (experimental)</option><option value="ml">ML only (diagnostic)</option></select></label><label>ML backend<select id="backend"><option value="wasm">CPU • WASM</option><option value="webgpu">Try WebGPU</option></select></label><p>Optional models are experimental. Scores are uncalibrated. Selecting a mode restarts calibration.</p><pre id="detail"></pre></dialog>
+<script src="config.js"></script><script src="stockfish.js"></script><script src="app.js"></script>
+</body></html>

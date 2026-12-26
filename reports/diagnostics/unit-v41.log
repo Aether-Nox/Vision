@@ -1,0 +1,123 @@
+
+> test
+> python -m unittest discover -s tests -v && node tests/vision.cjs && node tests/failure.cjs
+
+test_abstain (test_game.Tests.test_abstain) ... ok
+test_capture (test_game.Tests.test_capture) ... ok
+test_castle (test_game.Tests.test_castle) ... ok
+test_ep (test_game.Tests.test_ep) ... ok
+test_promotion (test_game.Tests.test_promotion) ... ok
+test_recovery (test_game.Tests.test_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.089s
+
+OK
+vision fixtures passed
+[
+  {
+    "name": "missing model",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.4420000000000073
+  },
+  {
+    "name": "CV exception",
+    "expected": "ML_ASSISTED",
+    "actual": "ML_ASSISTED",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.04449999999999932
+  },
+  {
+    "name": "conflict",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.07679999999999154
+  },
+  {
+    "name": "weak",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.041400000000010095
+  },
+  {
+    "name": "grid loss",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.0595000000000141
+  },
+  {
+    "name": "camera motion",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.055999999999983174
+  },
+  {
+    "name": "exposure",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.04250000000001819
+  },
+  {
+    "name": "occlusion",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.03789999999997917
+  },
+  {
+    "name": "model load error",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.04970000000000141
+  },
+  {
+    "name": "timeout",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.032200000000017326
+  },
+  {
+    "name": "invalid model",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.03669999999999618
+  },
+  {
+    "name": "disconnect",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.039199999999993906
+  },
+  {
+    "name": "stale",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.05179999999998586
+  },
+  {
+    "name": "correlated bad input",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.037900000000007594
+  },
+  {
+    "name": "recovery",
+    "expected": "FULL_HYBRID",
+    "actual": "FULL_HYBRID",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.0297000000000196
+  }
+]

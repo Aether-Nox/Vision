@@ -1,0 +1,15 @@
+http://127.0.0.1:49165
+observed missing weights CLASSICAL_CV_FALLBACK
+{"fault":"missing weights","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"Weights unavailable","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":732.1877}
+observed timeout CLASSICAL_CV_FALLBACK
+{"fault":"timeout","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"ML timeout","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":565.2475000000013}
+observed invalid CLASSICAL_CV_FALLBACK
+{"fault":"invalid","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":null,"confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":715.755799999999}
+observed out of memory CLASSICAL_CV_FALLBACK
+{"fault":"out of memory","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"ML worker unavailable","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":734.4278000000013}
+observed CV fault ML_ASSISTED
+{"fault":"CV fault","mode":"ML_ASSISTED","reason":null,"mlError":null,"confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":4825.1345}
+observed both fail SAFE_RECOVERY
+{"fault":"both fail","mode":"SAFE_RECOVERY","reason":"No reliable evidence","mlError":"unavailable","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":741.2251999999971}
+observed conflict SAFE_RECOVERY
+{"fault":"conflict","mode":"SAFE_RECOVERY","reason":"Engines disagree","mlError":null,"confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":741.4796999999999}

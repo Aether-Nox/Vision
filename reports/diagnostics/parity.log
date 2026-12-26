@@ -1,0 +1,2 @@
+core all web source files identical []
+dist all web source files identical [ 'assets/models/occupancy.onnx', 'assets/models/pieces.onnx' ]

@@ -1,0 +1,11 @@
+--------- beginning of main
+12-26 11:48:11.256  2365  2391 D Boardline: Asset 
+12-26 11:48:11.456  2365  2387 D Boardline: Asset style.css
+12-26 11:48:11.458  2365  2391 D Boardline: Asset config.js
+12-26 11:48:11.461  2365  2389 D Boardline: Asset stockfish.js
+12-26 11:48:11.462  2365  2389 D Boardline: Asset app.js
+12-26 11:48:11.518  2365  2398 D Boardline: Asset rules.js
+12-26 11:48:11.519  2365  2389 D Boardline: Asset example.mp4
+12-26 11:48:11.581  2365  2365 D Boardline: https://boardline.local/app.js:31 Rules worker Uncaught NetworkError: Failed to execute 'importScripts' on 'WorkerGlobalScope': The script at 'https://boardline.local/vendor/pyodide.js' failed to load. https://boardline.local/rules.js
+12-26 11:48:11.582  2365  2365 D Boardline: https://boardline.local/rules.js:1 Uncaught NetworkError: Failed to execute 'importScripts' on 'WorkerGlobalScope': The script at 'https://boardline.local/vendor/pyodide.js' failed to load.
+12-26 11:48:11.582  2365  2365 D Boardline: https://boardline.local/rules.js:1 Uncaught NetworkError: Failed to execute 'importScripts' on 'WorkerGlobalScope': The script at 'https://boardline.local/vendor/pyodide.js' failed to load.

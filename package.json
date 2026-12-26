@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "@techstark/opencv-js": "4.11.0-release.1",
+    "fflate": "0.8.4",
+    "onnxruntime-web": "1.22.0",
+    "playwright-core": "1.66.1",
+    "pyodide": "0.27.7",
+    "stockfish": "17.1.0"
+  },
+  "optionalDependencies": {
+    "@ffmpeg-installer/win32-x64": "4.1.0"
+  },
+  "name": "boardline",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/prepare.cjs && node scripts/build.cjs --core",
+    "build:ml": "node scripts/prepare.cjs --ml && node scripts/build.cjs",
+    "start": "node scripts/server.cjs --core --sample",
+    "start:ml": "node scripts/server.cjs --sample",
+    "test": "python -m unittest discover -s tests -v && node tests/vision.cjs && node tests/failure.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "test:replay": "node tests/replay.cjs",
+    "test:faults": "node tests/resilience.cjs",
+    "benchmark": "node scripts/run-benchmark.cjs",
+    "benchmark:external": "node scripts/prepare.cjs --external --ml && node tests/external.cjs"
+  }
+}

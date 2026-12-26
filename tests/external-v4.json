@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "urls": [
+    "https://raw.githubusercontent.com/VedPatel10/chessCV/25aaf3629e8afffaa0c461d4621937b728eee2b1/images/chessred1.jpg",
+    "https://raw.githubusercontent.com/VedPatel10/chessCV/25aaf3629e8afffaa0c461d4621937b728eee2b1/images/chessred2.JPG",
+    "https://raw.githubusercontent.com/Gabrocecco/photoChess/792ede4ac77ce4d80689bcaf5bb90114a6c81cf5/datasets/corners_labeled/test/images/021da074-749e9074a77f8d34d86e2218f26cdab4_jpg.rf.8079f8abd9f24ec16e76fcbf18489f46.jpg",
+    "https://raw.githubusercontent.com/Gabrocecco/photoChess/792ede4ac77ce4d80689bcaf5bb90114a6c81cf5/datasets/corners_labeled/test/images/062646cb-e0d38d159ad3a801d0304d7e275812cc_jpg.rf.fa0bb8160816a373df824349a24a11e7.jpg",
+    "https://raw.githubusercontent.com/Gabrocecco/photoChess/792ede4ac77ce4d80689bcaf5bb90114a6c81cf5/datasets/corners_labeled/test/images/1af46155-e4583d082076b2b549b3736ad1b193c9_jpg.rf.be7ed36bb2bee36cf4edad46fdd4ec75.jpg"
+  ],
+  "selection": "Both chessred JPEGs plus first three photoChess corners test JPEGs sorted by source path. No exclusions."
+}

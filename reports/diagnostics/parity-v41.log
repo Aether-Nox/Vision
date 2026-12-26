@@ -1,0 +1,2 @@
+core all shared UI, workers, rules, vision and configuration files identical []
+dist all shared UI, workers, rules, vision and configuration files identical [ 'assets/models/occupancy.onnx', 'assets/models/pieces.onnx' ]

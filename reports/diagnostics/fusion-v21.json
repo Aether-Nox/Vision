@@ -1,0 +1,107 @@
+[
+  {
+    "name": "missing model",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.4939999999999998
+  },
+  {
+    "name": "CV exception",
+    "expected": "ML_ASSISTED",
+    "actual": "ML_ASSISTED",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.04240000000001487
+  },
+  {
+    "name": "conflict",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.2119000000000142
+  },
+  {
+    "name": "weak",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.10190000000000055
+  },
+  {
+    "name": "grid loss",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.07549999999997681
+  },
+  {
+    "name": "camera motion",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.19060000000001764
+  },
+  {
+    "name": "exposure",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.12009999999997945
+  },
+  {
+    "name": "occlusion",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.026399999999995316
+  },
+  {
+    "name": "model load error",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.03110000000000923
+  },
+  {
+    "name": "timeout",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.029200000000003
+  },
+  {
+    "name": "invalid model",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.022999999999996135
+  },
+  {
+    "name": "disconnect",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.03840000000002419
+  },
+  {
+    "name": "stale",
+    "expected": "CLASSICAL_CV_FALLBACK",
+    "actual": "CLASSICAL_CV_FALLBACK",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.037800000000004275
+  },
+  {
+    "name": "correlated bad input",
+    "expected": "SAFE_RECOVERY",
+    "actual": "SAFE_RECOVERY",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.030699999999995953
+  },
+  {
+    "name": "recovery",
+    "expected": "FULL_HYBRID",
+    "actual": "FULL_HYBRID",
+    "recovered": "FULL_HYBRID",
+    "ms": 0.02949999999998454
+  }
+]

@@ -1,0 +1,15 @@
+http://127.0.0.1:49164
+{"at":13.858517,"ended":false,"proposed":["Confirm d2d4"],"reason":"Review move"}
+{"at":28.587751,"ended":false,"proposed":["Confirm d7d5"],"reason":"Review move"}
+matched 2 of 7
+[
+  'rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq d6 0 2',
+  'No supported legal line',
+  [
+    { at: 1798266237210, event: 'search', data: [Object] },
+    { at: 1798266247059, event: 'search', data: [Object] },
+    { at: 1798266251135, event: 'search', data: [Object] },
+    { at: 1798266252564, event: 'search', data: [Object] },
+    { at: 1798266256372, event: 'search', data: [Object] }
+  ]
+]

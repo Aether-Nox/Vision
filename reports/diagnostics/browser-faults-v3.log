@@ -1,0 +1,18 @@
+http://127.0.0.1:49165
+{"fault":"missing weights","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"ML timeout","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":844.9387999999999}
+{"fault":"timeout","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"ML timeout","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":837.3155000000006}
+{"fault":"invalid","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"ML timeout","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":631.6478999999999}
+{"fault":"out of memory","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"ML timeout","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":599.6169999999984}
+CV fault Expected values to be strictly equal:
++ actual - expected
+
++ 'SAFE_RECOVERY'
+- 'ML_ASSISTED'
+
+both fail page.waitForFunction: Timeout 9000ms exceeded.
+conflict Expected values to be strictly equal:
++ actual - expected
+
++ 'CLASSICAL_CV_FALLBACK'
+- 'SAFE_RECOVERY'
+

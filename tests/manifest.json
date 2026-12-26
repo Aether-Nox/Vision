@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "source": "test-assets/acceptance-video.mp4",
+  "hash": "60d6aba23b7005b3611f7123bc7448c2f85dd710229e081cc8e7334092d32064",
+  "annotation": "Manual reading of file and rank markers, start image, contact sheets and final sequence. Approximate inner corners. No external second annotator.",
+  "width": 478,
+  "height": 850,
+  "turn": 1,
+  "corners": [
+    [
+      79,
+      181
+    ],
+    [
+      389,
+      178
+    ],
+    [
+      393,
+      493
+    ],
+    [
+      83,
+      496
+    ]
+  ],
+  "moves": [
+    "d2d4",
+    "d7d5",
+    "b1c3",
+    "g8f6",
+    "c1f4",
+    "e7e6",
+    "g1f3"
+  ],
+  "samples": [
+    [
+      5,
+      0
+    ],
+    [
+      18,
+      1
+    ],
+    [
+      34,
+      2
+    ],
+    [
+      49,
+      3
+    ],
+    [
+      63,
+      4
+    ],
+    [
+      76,
+      5
+    ],
+    [
+      86,
+      6
+    ],
+    [
+      93.8,
+      7
+    ],
+    [
+      12.5,
+      null
+    ],
+    [
+      27.5,
+      null
+    ],
+    [
+      42.5,
+      null
+    ],
+    [
+      82.5,
+      null
+    ]
+  ]
+}

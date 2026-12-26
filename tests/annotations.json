@@ -1,0 +1,7 @@
+[
+  {"id":0,"condition":"green folding board, overhead, offset pieces","turn":0,"size":[800,798],"corners":[[122,142],[693,144],[679,723],[112,705]],"labels":["........","......P.","........",".......r","..k.....","R.......","..p..K..","........"],"source":"filename FEN checked against visible occupancy and printed coordinates"},
+  {"id":1,"condition":"pre-cropped gray board, two hand occlusions","turn":0,"size":[480,480],"corners":[[3,1],[479,1],[479,479],[8,479]],"labels":["#####???","##.###??",".......?","..###...","........","..#.....","##.#.??#","#####??#"],"source":"visible occupancy only, ? excludes ambiguous and covered tiles"},
+  {"id":2,"condition":"strong perspective, clock, lower corner clipped","turn":1,"size":[480,360],"corners":[[214,41],[410,122],[286,323],[56,178]],"source":"geometry only, corner extends below visible content"},
+  {"id":3,"condition":"ornate tall pieces, wood, oblique view","turn":0,"size":[800,600],"corners":[[261,309],[439,212],[591,319],[408,455]],"source":"geometry only, image order from leftmost corner"},
+  {"id":4,"condition":"two boards, both incomplete, foreground cropped","turn":0,"source":"ambiguous, must abstain without a selected board"}
+]

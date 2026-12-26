@@ -1,0 +1,11 @@
+test_abstain (test_game.Tests.test_abstain) ... ok
+test_capture (test_game.Tests.test_capture) ... ok
+test_castle (test_game.Tests.test_castle) ... ok
+test_ep (test_game.Tests.test_ep) ... ok
+test_promotion (test_game.Tests.test_promotion) ... ok
+test_recovery (test_game.Tests.test_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.112s
+
+OK

@@ -1,0 +1,8 @@
+http://127.0.0.1:49165
+{"fault":"missing weights","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"Weights unavailable","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":742.4829}
+{"fault":"timeout","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"ML timeout","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":831.6652999999997}
+{"fault":"invalid","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":null,"confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":740.7608}
+{"fault":"out of memory","mode":"CLASSICAL_CV_FALLBACK","reason":null,"mlError":"ML worker unavailable","confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":723.6656000000003}
+CV fault page.waitForFunction: Timeout 9000ms exceeded.
+both fail page.waitForFunction: Timeout 9000ms exceeded.
+{"fault":"conflict","mode":"SAFE_RECOVERY","reason":"Engines disagree","mlError":null,"confirmed":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","manualSwitchRecoveryMs":4273.135000000002}
